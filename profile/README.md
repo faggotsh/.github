@@ -1,3 +1,4 @@
 - [fargone.sh](https://fargone.sh) • free PaSS for things that seem cool
-- [nf.fargone.sh](https://nf.fargone.sh) • open notification provider (like ntfy)
 - [events.fargone.sh](https://events.fargone.sh) • naarm local hack nights
+- [nf.fargone.sh](https://nf.fargone.sh) • open notification provider (like ntfy)
+- [loft.fargone.sh](https://loft.fargone.sh) • type safe interpreted programming language
